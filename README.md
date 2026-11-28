@@ -67,3 +67,6 @@ cd frontend && npm test
 - The ATS score is a heuristic estimate.
 - Collaboration rooms and rate limits live in server memory (single instance, cleared on restart).
 - The token is kept in localStorage. An HttpOnly cookie with refresh tokens is a stronger next step.
+
+## Live demo
+https://prepforge-ouge.vercel.app
