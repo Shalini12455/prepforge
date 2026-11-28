@@ -1,4 +1,4 @@
-export const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8080').replace(/\/$/, '')
+﻿export const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8080').replace(/\/$/, '')
 const TOKEN_KEY = 'prepforge.token'
 
 export const token = {
@@ -18,7 +18,7 @@ export class ApiError extends Error {
 }
 
 export async function api(path, { method = 'GET', body } = {}) {
-  const headers = { 'X-Timezone': Intl.DateTimeFormat().resolvedOptions().timeZone }
+  const headers = { Accept: 'application/json', 'X-Timezone': Intl.DateTimeFormat().resolvedOptions().timeZone }
   const isAuthCall = path === '/api/auth/login' || path === '/api/auth/register'
   // The server rejects a stale token even on public routes, so omit it here.
   const sent = isAuthCall ? null : token.get()
