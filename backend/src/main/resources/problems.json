@@ -1,0 +1,2699 @@
+[
+ {
+  "id": "two-sum",
+  "title": "Two Sum",
+  "difficulty": "Easy",
+  "topic": "Hashing",
+  "description": "Return the indices (in increasing order) of the two numbers that add up to target. Exactly one answer exists.",
+  "functionName": {
+   "javascript": "twoSum",
+   "python": "two_sum"
+  },
+  "starter": {
+   "javascript": "function twoSum(nums, target) {\n  // write your solution\n}\n",
+   "python": "def two_sum(nums, target):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "nums",
+   "target"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      2,
+      7,
+      11,
+      15
+     ],
+     9
+    ],
+    "expected": [
+     0,
+     1
+    ]
+   },
+   {
+    "args": [
+     [
+      3,
+      2,
+      4
+     ],
+     6
+    ],
+    "expected": [
+     1,
+     2
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      2,
+      7,
+      11,
+      15
+     ],
+     9
+    ],
+    "expected": [
+     0,
+     1
+    ]
+   },
+   {
+    "args": [
+     [
+      3,
+      2,
+      4
+     ],
+     6
+    ],
+    "expected": [
+     1,
+     2
+    ]
+   },
+   {
+    "args": [
+     [
+      3,
+      3
+     ],
+     6
+    ],
+    "expected": [
+     0,
+     1
+    ]
+   },
+   {
+    "args": [
+     [
+      -1,
+      -2,
+      -3,
+      -4,
+      -5
+     ],
+     -8
+    ],
+    "expected": [
+     2,
+     4
+    ]
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "For each number, which other number do you need?",
+   "Store numbers you have seen in a hash map."
+  ]
+ },
+ {
+  "id": "contains-duplicate",
+  "title": "Contains Duplicate",
+  "difficulty": "Easy",
+  "topic": "Hashing",
+  "description": "Return true if any value appears at least twice in the array.",
+  "functionName": {
+   "javascript": "containsDuplicate",
+   "python": "contains_duplicate"
+  },
+  "starter": {
+   "javascript": "function containsDuplicate(nums) {\n  // write your solution\n}\n",
+   "python": "def contains_duplicate(nums):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "nums"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      1,
+      2,
+      3,
+      1
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    "expected": false
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      1,
+      2,
+      3,
+      1
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     []
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     [
+      5,
+      5
+     ]
+    ],
+    "expected": true
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "A set removes duplicates."
+  ]
+ },
+ {
+  "id": "group-anagrams",
+  "title": "Group Anagrams",
+  "difficulty": "Medium",
+  "topic": "Hashing",
+  "description": "Group words that are anagrams of each other. Groups and words may be returned in any order.",
+  "functionName": {
+   "javascript": "groupAnagrams",
+   "python": "group_anagrams"
+  },
+  "starter": {
+   "javascript": "function groupAnagrams(words) {\n  // write your solution\n}\n",
+   "python": "def group_anagrams(words):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "words"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      "eat",
+      "tea",
+      "tan",
+      "ate",
+      "nat",
+      "bat"
+     ]
+    ],
+    "expected": [
+     [
+      "bat"
+     ],
+     [
+      "nat",
+      "tan"
+     ],
+     [
+      "ate",
+      "eat",
+      "tea"
+     ]
+    ]
+   },
+   {
+    "args": [
+     [
+      ""
+     ]
+    ],
+    "expected": [
+     [
+      ""
+     ]
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      "eat",
+      "tea",
+      "tan",
+      "ate",
+      "nat",
+      "bat"
+     ]
+    ],
+    "expected": [
+     [
+      "bat"
+     ],
+     [
+      "nat",
+      "tan"
+     ],
+     [
+      "ate",
+      "eat",
+      "tea"
+     ]
+    ]
+   },
+   {
+    "args": [
+     [
+      ""
+     ]
+    ],
+    "expected": [
+     [
+      ""
+     ]
+    ]
+   },
+   {
+    "args": [
+     [
+      "a"
+     ]
+    ],
+    "expected": [
+     [
+      "a"
+     ]
+    ]
+   }
+  ],
+  "compare": "unordered",
+  "hints": [
+   "Anagrams look identical after sorting their letters.",
+   "Use that sorted string as a map key."
+  ]
+ },
+ {
+  "id": "best-time-stock",
+  "title": "Best Time to Buy and Sell Stock",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "description": "prices[i] is the price on day i. Return the largest profit from one buy followed by one later sale, or 0.",
+  "functionName": {
+   "javascript": "bestTimeStock",
+   "python": "best_time_stock"
+  },
+  "starter": {
+   "javascript": "function bestTimeStock(prices) {\n  // write your solution\n}\n",
+   "python": "def best_time_stock(prices):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "prices"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      7,
+      1,
+      5,
+      3,
+      6,
+      4
+     ]
+    ],
+    "expected": 5
+   },
+   {
+    "args": [
+     [
+      7,
+      6,
+      4,
+      3,
+      1
+     ]
+    ],
+    "expected": 0
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      7,
+      1,
+      5,
+      3,
+      6,
+      4
+     ]
+    ],
+    "expected": 5
+   },
+   {
+    "args": [
+     [
+      7,
+      6,
+      4,
+      3,
+      1
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      1,
+      2
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      2,
+      4,
+      1
+     ]
+    ],
+    "expected": 2
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Track the lowest price seen so far."
+  ]
+ },
+ {
+  "id": "product-except-self",
+  "title": "Product of Array Except Self",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "description": "Return an array where element i is the product of every number except nums[i]. Do not use division; aim for O(n).",
+  "functionName": {
+   "javascript": "productExceptSelf",
+   "python": "product_except_self"
+  },
+  "starter": {
+   "javascript": "function productExceptSelf(nums) {\n  // write your solution\n}\n",
+   "python": "def product_except_self(nums):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "nums"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    "expected": [
+     24,
+     12,
+     8,
+     6
+    ]
+   },
+   {
+    "args": [
+     [
+      -1,
+      1,
+      0,
+      -3,
+      3
+     ]
+    ],
+    "expected": [
+     0,
+     0,
+     9,
+     0,
+     0
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    "expected": [
+     24,
+     12,
+     8,
+     6
+    ]
+   },
+   {
+    "args": [
+     [
+      -1,
+      1,
+      0,
+      -3,
+      3
+     ]
+    ],
+    "expected": [
+     0,
+     0,
+     9,
+     0,
+     0
+    ]
+   },
+   {
+    "args": [
+     [
+      2,
+      3
+     ]
+    ],
+    "expected": [
+     3,
+     2
+    ]
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Combine a prefix product with a suffix product."
+  ]
+ },
+ {
+  "id": "valid-palindrome",
+  "title": "Valid Palindrome",
+  "difficulty": "Easy",
+  "topic": "Two Pointers",
+  "description": "Ignoring case and non-alphanumeric characters, return true if the string reads the same both ways.",
+  "functionName": {
+   "javascript": "validPalindrome",
+   "python": "valid_palindrome"
+  },
+  "starter": {
+   "javascript": "function validPalindrome(s) {\n  // write your solution\n}\n",
+   "python": "def valid_palindrome(s):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "s"
+  ],
+  "examples": [
+   {
+    "args": [
+     "A man, a plan, a canal: Panama"
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     "race a car"
+    ],
+    "expected": false
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     "A man, a plan, a canal: Panama"
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     "race a car"
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     " "
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     "0P"
+    ],
+    "expected": false
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Move one pointer from each end and skip punctuation."
+  ]
+ },
+ {
+  "id": "container-water",
+  "title": "Container With Most Water",
+  "difficulty": "Medium",
+  "topic": "Two Pointers",
+  "description": "Each number is the height of a vertical line. Return the most water two lines can hold.",
+  "functionName": {
+   "javascript": "containerWater",
+   "python": "container_water"
+  },
+  "starter": {
+   "javascript": "function containerWater(height) {\n  // write your solution\n}\n",
+   "python": "def container_water(height):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "height"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      1,
+      8,
+      6,
+      2,
+      5,
+      4,
+      8,
+      3,
+      7
+     ]
+    ],
+    "expected": 49
+   },
+   {
+    "args": [
+     [
+      1,
+      1
+     ]
+    ],
+    "expected": 1
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      1,
+      8,
+      6,
+      2,
+      5,
+      4,
+      8,
+      3,
+      7
+     ]
+    ],
+    "expected": 49
+   },
+   {
+    "args": [
+     [
+      1,
+      1
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      4,
+      3,
+      2,
+      1,
+      4
+     ]
+    ],
+    "expected": 16
+   },
+   {
+    "args": [
+     [
+      1,
+      2,
+      1
+     ]
+    ],
+    "expected": 2
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Start with the widest container.",
+   "Only moving the shorter line can help."
+  ]
+ },
+ {
+  "id": "three-sum",
+  "title": "3Sum",
+  "difficulty": "Medium",
+  "topic": "Two Pointers",
+  "description": "Return all unique triplets that sum to zero, in any order.",
+  "functionName": {
+   "javascript": "threeSum",
+   "python": "three_sum"
+  },
+  "starter": {
+   "javascript": "function threeSum(nums) {\n  // write your solution\n}\n",
+   "python": "def three_sum(nums):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "nums"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      -1,
+      0,
+      1,
+      2,
+      -1,
+      -4
+     ]
+    ],
+    "expected": [
+     [
+      -1,
+      -1,
+      2
+     ],
+     [
+      -1,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "args": [
+     [
+      0,
+      1,
+      1
+     ]
+    ],
+    "expected": []
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      -1,
+      0,
+      1,
+      2,
+      -1,
+      -4
+     ]
+    ],
+    "expected": [
+     [
+      -1,
+      -1,
+      2
+     ],
+     [
+      -1,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "args": [
+     [
+      0,
+      1,
+      1
+     ]
+    ],
+    "expected": []
+   },
+   {
+    "args": [
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "expected": [
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "compare": "unordered",
+  "hints": [
+   "Sort first.",
+   "Fix one number and use two pointers for the other two."
+  ]
+ },
+ {
+  "id": "longest-substring",
+  "title": "Longest Substring Without Repeating Characters",
+  "difficulty": "Medium",
+  "topic": "Sliding Window",
+  "description": "Return the length of the longest substring with all different characters.",
+  "functionName": {
+   "javascript": "longestSubstring",
+   "python": "longest_substring"
+  },
+  "starter": {
+   "javascript": "function longestSubstring(s) {\n  // write your solution\n}\n",
+   "python": "def longest_substring(s):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "s"
+  ],
+  "examples": [
+   {
+    "args": [
+     "abcabcbb"
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     "bbbbb"
+    ],
+    "expected": 1
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     "abcabcbb"
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     "bbbbb"
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     "pwwkew"
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     ""
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     "abba"
+    ],
+    "expected": 2
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Keep a window with no repeats.",
+   "Remember the last index of each character."
+  ]
+ },
+ {
+  "id": "max-sum-k",
+  "title": "Maximum Sum of K Consecutive Numbers",
+  "difficulty": "Easy",
+  "topic": "Sliding Window",
+  "description": "Return the largest sum of any k consecutive elements. 1 <= k <= length.",
+  "functionName": {
+   "javascript": "maxSumK",
+   "python": "max_sum_k"
+  },
+  "starter": {
+   "javascript": "function maxSumK(nums, k) {\n  // write your solution\n}\n",
+   "python": "def max_sum_k(nums, k):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "nums",
+   "k"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      2,
+      1,
+      5,
+      1,
+      3,
+      2
+     ],
+     3
+    ],
+    "expected": 9
+   },
+   {
+    "args": [
+     [
+      2,
+      3,
+      4,
+      1,
+      5
+     ],
+     2
+    ],
+    "expected": 7
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      2,
+      1,
+      5,
+      1,
+      3,
+      2
+     ],
+     3
+    ],
+    "expected": 9
+   },
+   {
+    "args": [
+     [
+      2,
+      3,
+      4,
+      1,
+      5
+     ],
+     2
+    ],
+    "expected": 7
+   },
+   {
+    "args": [
+     [
+      -1,
+      -2,
+      -3
+     ],
+     2
+    ],
+    "expected": -3
+   },
+   {
+    "args": [
+     [
+      5
+     ],
+     1
+    ],
+    "expected": 5
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Add the entering number and subtract the leaving one."
+  ]
+ },
+ {
+  "id": "valid-parentheses",
+  "title": "Valid Parentheses",
+  "difficulty": "Easy",
+  "topic": "Stack",
+  "description": "Return true if every bracket in the string of ()[]{} is closed in the correct order.",
+  "functionName": {
+   "javascript": "validParentheses",
+   "python": "valid_parentheses"
+  },
+  "starter": {
+   "javascript": "function validParentheses(s) {\n  // write your solution\n}\n",
+   "python": "def valid_parentheses(s):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "s"
+  ],
+  "examples": [
+   {
+    "args": [
+     "()"
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     "()[]{}"
+    ],
+    "expected": true
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     "()"
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     "()[]{}"
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     "(]"
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     "([)]"
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     "{[]}"
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     "("
+    ],
+    "expected": false
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Push opening brackets onto a stack."
+  ]
+ },
+ {
+  "id": "daily-temperatures",
+  "title": "Daily Temperatures",
+  "difficulty": "Medium",
+  "topic": "Stack",
+  "description": "For each day return how many days you wait for a warmer temperature, or 0 if none.",
+  "functionName": {
+   "javascript": "dailyTemperatures",
+   "python": "daily_temperatures"
+  },
+  "starter": {
+   "javascript": "function dailyTemperatures(temps) {\n  // write your solution\n}\n",
+   "python": "def daily_temperatures(temps):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "temps"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      73,
+      74,
+      75,
+      71,
+      69,
+      72,
+      76,
+      73
+     ]
+    ],
+    "expected": [
+     1,
+     1,
+     4,
+     2,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "args": [
+     [
+      30,
+      40,
+      50,
+      60
+     ]
+    ],
+    "expected": [
+     1,
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      73,
+      74,
+      75,
+      71,
+      69,
+      72,
+      76,
+      73
+     ]
+    ],
+    "expected": [
+     1,
+     1,
+     4,
+     2,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "args": [
+     [
+      30,
+      40,
+      50,
+      60
+     ]
+    ],
+    "expected": [
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "args": [
+     [
+      30,
+      60,
+      90
+     ]
+    ],
+    "expected": [
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "args": [
+     [
+      50,
+      50
+     ]
+    ],
+    "expected": [
+     0,
+     0
+    ]
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Keep a stack of days still waiting for warmth."
+  ]
+ },
+ {
+  "id": "binary-search",
+  "title": "Binary Search",
+  "difficulty": "Easy",
+  "topic": "Binary Search",
+  "description": "Return the index of target in the sorted array, or -1. Use O(log n) time.",
+  "functionName": {
+   "javascript": "binarySearch",
+   "python": "binary_search"
+  },
+  "starter": {
+   "javascript": "function binarySearch(nums, target) {\n  // write your solution\n}\n",
+   "python": "def binary_search(nums, target):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "nums",
+   "target"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      -1,
+      0,
+      3,
+      5,
+      9,
+      12
+     ],
+     9
+    ],
+    "expected": 4
+   },
+   {
+    "args": [
+     [
+      -1,
+      0,
+      3,
+      5,
+      9,
+      12
+     ],
+     2
+    ],
+    "expected": -1
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      -1,
+      0,
+      3,
+      5,
+      9,
+      12
+     ],
+     9
+    ],
+    "expected": 4
+   },
+   {
+    "args": [
+     [
+      -1,
+      0,
+      3,
+      5,
+      9,
+      12
+     ],
+     2
+    ],
+    "expected": -1
+   },
+   {
+    "args": [
+     [
+      5
+     ],
+     5
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [],
+     1
+    ],
+    "expected": -1
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Halve the search range every step."
+  ]
+ },
+ {
+  "id": "search-rotated",
+  "title": "Search in Rotated Sorted Array",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "description": "A sorted array of distinct numbers was rotated. Return the index of target, or -1, in O(log n).",
+  "functionName": {
+   "javascript": "searchRotated",
+   "python": "search_rotated"
+  },
+  "starter": {
+   "javascript": "function searchRotated(nums, target) {\n  // write your solution\n}\n",
+   "python": "def search_rotated(nums, target):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "nums",
+   "target"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      4,
+      5,
+      6,
+      7,
+      0,
+      1,
+      2
+     ],
+     0
+    ],
+    "expected": 4
+   },
+   {
+    "args": [
+     [
+      4,
+      5,
+      6,
+      7,
+      0,
+      1,
+      2
+     ],
+     3
+    ],
+    "expected": -1
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      4,
+      5,
+      6,
+      7,
+      0,
+      1,
+      2
+     ],
+     0
+    ],
+    "expected": 4
+   },
+   {
+    "args": [
+     [
+      4,
+      5,
+      6,
+      7,
+      0,
+      1,
+      2
+     ],
+     3
+    ],
+    "expected": -1
+   },
+   {
+    "args": [
+     [
+      1
+     ],
+     0
+    ],
+    "expected": -1
+   },
+   {
+    "args": [
+     [
+      3,
+      1
+     ],
+     1
+    ],
+    "expected": 1
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "At every step one half is still sorted."
+  ]
+ },
+ {
+  "id": "max-depth",
+  "title": "Maximum Depth of Binary Tree",
+  "difficulty": "Easy",
+  "topic": "Trees",
+  "description": "The tree is an array: children of index i are at 2i+1 and 2i+2, and null means no node. Return the maximum depth.",
+  "functionName": {
+   "javascript": "maxDepth",
+   "python": "max_depth"
+  },
+  "starter": {
+   "javascript": "function maxDepth(tree) {\n  // write your solution\n}\n",
+   "python": "def max_depth(tree):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "tree"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      3,
+      9,
+      20,
+      null,
+      null,
+      15,
+      7
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     [
+      1,
+      null,
+      2
+     ]
+    ],
+    "expected": 2
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      3,
+      9,
+      20,
+      null,
+      null,
+      15,
+      7
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     [
+      1,
+      null,
+      2
+     ]
+    ],
+    "expected": 2
+   },
+   {
+    "args": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      1
+     ]
+    ],
+    "expected": 1
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Depth is 1 plus the deeper child."
+  ]
+ },
+ {
+  "id": "validate-bst",
+  "title": "Validate Binary Search Tree",
+  "difficulty": "Medium",
+  "topic": "Trees",
+  "description": "The tree is an array: children of index i are at 2i+1 and 2i+2, and null means no node. Return true if it is a strict binary search tree.",
+  "functionName": {
+   "javascript": "validateBst",
+   "python": "validate_bst"
+  },
+  "starter": {
+   "javascript": "function validateBst(tree) {\n  // write your solution\n}\n",
+   "python": "def validate_bst(tree):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "tree"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      2,
+      1,
+      3
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     [
+      5,
+      1,
+      4,
+      null,
+      null,
+      3,
+      6
+     ]
+    ],
+    "expected": false
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      2,
+      1,
+      3
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     [
+      5,
+      1,
+      4,
+      null,
+      null,
+      3,
+      6
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     [
+      5,
+      4,
+      6,
+      null,
+      null,
+      3,
+      7
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     []
+    ],
+    "expected": true
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Each node must fit inside a range set by all its ancestors."
+  ]
+ },
+ {
+  "id": "number-of-islands",
+  "title": "Number of Islands",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "description": "grid is a list of strings of '1' (land) and '0' (water). Count islands connected horizontally or vertically.",
+  "functionName": {
+   "javascript": "numberOfIslands",
+   "python": "number_of_islands"
+  },
+  "starter": {
+   "javascript": "function numberOfIslands(grid) {\n  // write your solution\n}\n",
+   "python": "def number_of_islands(grid):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "grid"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      "11110",
+      "11010",
+      "11000",
+      "00000"
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      "11000",
+      "11000",
+      "00100",
+      "00011"
+     ]
+    ],
+    "expected": 3
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      "11110",
+      "11010",
+      "11000",
+      "00000"
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      "11000",
+      "11000",
+      "00100",
+      "00011"
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     [
+      "0"
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      "101",
+      "010",
+      "101"
+     ]
+    ],
+    "expected": 5
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Each unvisited land cell starts a new island.",
+   "Flood fill with DFS or BFS."
+  ]
+ },
+ {
+  "id": "course-schedule",
+  "title": "Course Schedule",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "description": "There are n courses (0..n-1). [a, b] means take b before a. Return true if all courses can be finished.",
+  "functionName": {
+   "javascript": "courseSchedule",
+   "python": "course_schedule"
+  },
+  "starter": {
+   "javascript": "function courseSchedule(n, prerequisites) {\n  // write your solution\n}\n",
+   "python": "def course_schedule(n, prerequisites):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "n",
+   "prerequisites"
+  ],
+  "examples": [
+   {
+    "args": [
+     2,
+     [
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     2,
+     [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "expected": false
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     2,
+     [
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     2,
+     [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     4,
+     [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     3,
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     1,
+     []
+    ],
+    "expected": true
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "This asks whether a directed graph has a cycle.",
+   "Try topological sorting."
+  ]
+ },
+ {
+  "id": "climbing-stairs",
+  "title": "Climbing Stairs",
+  "difficulty": "Easy",
+  "topic": "Dynamic Programming",
+  "description": "You climb 1 or 2 steps at a time. Return the number of ways to reach step n.",
+  "functionName": {
+   "javascript": "climbingStairs",
+   "python": "climbing_stairs"
+  },
+  "starter": {
+   "javascript": "function climbingStairs(n) {\n  // write your solution\n}\n",
+   "python": "def climbing_stairs(n):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "n"
+  ],
+  "examples": [
+   {
+    "args": [
+     2
+    ],
+    "expected": 2
+   },
+   {
+    "args": [
+     3
+    ],
+    "expected": 3
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     2
+    ],
+    "expected": 2
+   },
+   {
+    "args": [
+     3
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     5
+    ],
+    "expected": 8
+   },
+   {
+    "args": [
+     1
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     20
+    ],
+    "expected": 10946
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "ways(n) depends on the two previous steps."
+  ]
+ },
+ {
+  "id": "house-robber",
+  "title": "House Robber",
+  "difficulty": "Medium",
+  "topic": "Dynamic Programming",
+  "description": "Return the largest total you can take if you cannot take from two adjacent houses.",
+  "functionName": {
+   "javascript": "houseRobber",
+   "python": "house_robber"
+  },
+  "starter": {
+   "javascript": "function houseRobber(money) {\n  // write your solution\n}\n",
+   "python": "def house_robber(money):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "money"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      1,
+      2,
+      3,
+      1
+     ]
+    ],
+    "expected": 4
+   },
+   {
+    "args": [
+     [
+      2,
+      7,
+      9,
+      3,
+      1
+     ]
+    ],
+    "expected": 12
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      1,
+      2,
+      3,
+      1
+     ]
+    ],
+    "expected": 4
+   },
+   {
+    "args": [
+     [
+      2,
+      7,
+      9,
+      3,
+      1
+     ]
+    ],
+    "expected": 12
+   },
+   {
+    "args": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      2,
+      1,
+      1,
+      2
+     ]
+    ],
+    "expected": 4
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "For each house: skip it, or take it plus the best from two back."
+  ]
+ },
+ {
+  "id": "coin-change",
+  "title": "Coin Change",
+  "difficulty": "Medium",
+  "topic": "Dynamic Programming",
+  "description": "Return the fewest coins that make amount, or -1 if impossible. Coins can be reused.",
+  "functionName": {
+   "javascript": "coinChange",
+   "python": "coin_change"
+  },
+  "starter": {
+   "javascript": "function coinChange(coins, amount) {\n  // write your solution\n}\n",
+   "python": "def coin_change(coins, amount):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "coins",
+   "amount"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      1,
+      2,
+      5
+     ],
+     11
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     [
+      2
+     ],
+     3
+    ],
+    "expected": -1
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      1,
+      2,
+      5
+     ],
+     11
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     [
+      2
+     ],
+     3
+    ],
+    "expected": -1
+   },
+   {
+    "args": [
+     [
+      1
+     ],
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      186,
+      419,
+      83,
+      408
+     ],
+     6249
+    ],
+    "expected": 20
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Greedy fails for some coin sets.",
+   "Build the answer for every amount from 0 upward."
+  ]
+ },
+ {
+  "id": "maximum-subarray",
+  "title": "Maximum Subarray",
+  "difficulty": "Medium",
+  "topic": "Dynamic Programming",
+  "description": "Return the largest sum of a non-empty contiguous subarray.",
+  "functionName": {
+   "javascript": "maximumSubarray",
+   "python": "maximum_subarray"
+  },
+  "starter": {
+   "javascript": "function maximumSubarray(nums) {\n  // write your solution\n}\n",
+   "python": "def maximum_subarray(nums):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "nums"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      -2,
+      1,
+      -3,
+      4,
+      -1,
+      2,
+      1,
+      -5,
+      4
+     ]
+    ],
+    "expected": 6
+   },
+   {
+    "args": [
+     [
+      1
+     ]
+    ],
+    "expected": 1
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      -2,
+      1,
+      -3,
+      4,
+      -1,
+      2,
+      1,
+      -5,
+      4
+     ]
+    ],
+    "expected": 6
+   },
+   {
+    "args": [
+     [
+      1
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      5,
+      4,
+      -1,
+      7,
+      8
+     ]
+    ],
+    "expected": 23
+   },
+   {
+    "args": [
+     [
+      -3,
+      -2,
+      -5
+     ]
+    ],
+    "expected": -2
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Decide whether to extend the previous subarray or start again."
+  ]
+ },
+ {
+  "id": "jump-game",
+  "title": "Jump Game",
+  "difficulty": "Medium",
+  "topic": "Greedy",
+  "description": "Each number is your maximum jump length from that index. Return true if you can reach the last index.",
+  "functionName": {
+   "javascript": "jumpGame",
+   "python": "jump_game"
+  },
+  "starter": {
+   "javascript": "function jumpGame(nums) {\n  // write your solution\n}\n",
+   "python": "def jump_game(nums):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "nums"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      2,
+      3,
+      1,
+      1,
+      4
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     [
+      3,
+      2,
+      1,
+      0,
+      4
+     ]
+    ],
+    "expected": false
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      2,
+      3,
+      1,
+      1,
+      4
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     [
+      3,
+      2,
+      1,
+      0,
+      4
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     [
+      0
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     [
+      2,
+      0,
+      0
+     ]
+    ],
+    "expected": true
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Track the furthest index you can reach."
+  ]
+ },
+ {
+  "id": "merge-intervals",
+  "title": "Merge Intervals",
+  "difficulty": "Medium",
+  "topic": "Greedy",
+  "description": "Merge all overlapping intervals and return them sorted by start.",
+  "functionName": {
+   "javascript": "mergeIntervals",
+   "python": "merge_intervals"
+  },
+  "starter": {
+   "javascript": "function mergeIntervals(intervals) {\n  // write your solution\n}\n",
+   "python": "def merge_intervals(intervals):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "intervals"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       15,
+       18
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      6
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      18
+     ]
+    ]
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      5
+     ]
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       15,
+       18
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      6
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      18
+     ]
+    ]
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      5
+     ]
+    ]
+   },
+   {
+    "args": [
+     [
+      [
+       5,
+       6
+      ],
+      [
+       1,
+       10
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      10
+     ]
+    ]
+   },
+   {
+    "args": [
+     []
+    ],
+    "expected": []
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "Sort by start time first."
+  ]
+ },
+ {
+  "id": "kth-largest",
+  "title": "Kth Largest Element",
+  "difficulty": "Medium",
+  "topic": "Heap",
+  "description": "Return the kth largest element (counting duplicates). Try to beat O(n log n).",
+  "functionName": {
+   "javascript": "kthLargest",
+   "python": "kth_largest"
+  },
+  "starter": {
+   "javascript": "function kthLargest(nums, k) {\n  // write your solution\n}\n",
+   "python": "def kth_largest(nums, k):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "nums",
+   "k"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      3,
+      2,
+      1,
+      5,
+      6,
+      4
+     ],
+     2
+    ],
+    "expected": 5
+   },
+   {
+    "args": [
+     [
+      3,
+      2,
+      3,
+      1,
+      2,
+      4,
+      5,
+      5,
+      6
+     ],
+     4
+    ],
+    "expected": 4
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      3,
+      2,
+      1,
+      5,
+      6,
+      4
+     ],
+     2
+    ],
+    "expected": 5
+   },
+   {
+    "args": [
+     [
+      3,
+      2,
+      3,
+      1,
+      2,
+      4,
+      5,
+      5,
+      6
+     ],
+     4
+    ],
+    "expected": 4
+   },
+   {
+    "args": [
+     [
+      1
+     ],
+     1
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      -1,
+      -5,
+      -2
+     ],
+     3
+    ],
+    "expected": -5
+   }
+  ],
+  "compare": "exact",
+  "hints": [
+   "A min-heap of size k keeps the k largest values."
+  ]
+ },
+ {
+  "id": "subsets",
+  "title": "Subsets",
+  "difficulty": "Medium",
+  "topic": "Backtracking",
+  "description": "Return every subset of the distinct numbers, in any order.",
+  "functionName": {
+   "javascript": "subsets",
+   "python": "subsets"
+  },
+  "starter": {
+   "javascript": "function subsets(nums) {\n  // write your solution\n}\n",
+   "python": "def subsets(nums):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "nums"
+  ],
+  "examples": [
+   {
+    "args": [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    "expected": [
+     [],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "args": [
+     [
+      0
+     ]
+    ],
+    "expected": [
+     [],
+     [
+      0
+     ]
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    "expected": [
+     [],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "args": [
+     [
+      0
+     ]
+    ],
+    "expected": [
+     [],
+     [
+      0
+     ]
+    ]
+   },
+   {
+    "args": [
+     []
+    ],
+    "expected": [
+     []
+    ]
+   }
+  ],
+  "compare": "unordered",
+  "hints": [
+   "For each number, include it or leave it out."
+  ]
+ },
+ {
+  "id": "generate-parentheses",
+  "title": "Generate Parentheses",
+  "difficulty": "Medium",
+  "topic": "Backtracking",
+  "description": "Return all valid strings made of n pairs of parentheses, in any order.",
+  "functionName": {
+   "javascript": "generateParentheses",
+   "python": "generate_parentheses"
+  },
+  "starter": {
+   "javascript": "function generateParentheses(n) {\n  // write your solution\n}\n",
+   "python": "def generate_parentheses(n):\n    # write your solution\n    pass\n"
+  },
+  "params": [
+   "n"
+  ],
+  "examples": [
+   {
+    "args": [
+     1
+    ],
+    "expected": [
+     "()"
+    ]
+   },
+   {
+    "args": [
+     2
+    ],
+    "expected": [
+     "(())",
+     "()()"
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "args": [
+     1
+    ],
+    "expected": [
+     "()"
+    ]
+   },
+   {
+    "args": [
+     2
+    ],
+    "expected": [
+     "(())",
+     "()()"
+    ]
+   },
+   {
+    "args": [
+     3
+    ],
+    "expected": [
+     "((()))",
+     "(()())",
+     "(())()",
+     "()(())",
+     "()()()"
+    ]
+   }
+  ],
+  "compare": "unordered",
+  "hints": [
+   "Only add ')' when there is an unmatched '('."
+  ]
+ }
+]

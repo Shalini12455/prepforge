@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+.env
+.env.local
+# Never commit Firebase private keys.
+*firebase-adminsdk*.json
+serviceAccount*.json
+.DS_Store
+.idea/
+.vscode/

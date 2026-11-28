@@ -1,0 +1,22 @@
+# Render Blueprint: New > Blueprint, then select this repository.
+services:
+  - type: web
+    name: prepforge-api
+    runtime: docker
+    plan: free
+    region: singapore
+    rootDir: backend
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_STORE
+        value: firestore
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: FIREBASE_SERVICE_ACCOUNT_BASE64
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash

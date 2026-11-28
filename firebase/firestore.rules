@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Browsers never talk to Firestore directly. The Spring Boot server uses the
+    // Admin SDK, which is not restricted by these rules.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
